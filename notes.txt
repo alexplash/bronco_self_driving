@@ -1,0 +1,20 @@
+
+
+user input -> model -> response1
+
+response1 -> model -> response2
+
+response2 -> model -> response3
+
+end loop
+
+
+
+state management memory structure
+-------------------------------------
+
+* chronological order list of maps
+* each map contains a speaker ID (user, model, etc.)
+* each map contains an action id (which tool was used)
+* each map contains the content of the tool call (the code content, the reasoning content, etc.)
+* each map contains the output of the tool call (the result of the code content, etc.)
